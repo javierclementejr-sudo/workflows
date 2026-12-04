@@ -7,6 +7,7 @@ test('recorta título y crea tarea', async () => {
   const service = createService(memoryRepository());
   const created = await service.create({ title: '  CI/CD  ' });
   assert.equal(created.title, 'CI/CD');
+  assert.equal(created.done, false);
   assert.equal((await service.list()).length, 1);
 });
 test('completa tarea y da 404 para la inexistente', async () => {
