@@ -1,3 +1,4 @@
+const sinUsar = 42;
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const { validateTitle, createService } = require('../../src/taskService');
