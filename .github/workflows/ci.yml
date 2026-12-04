@@ -26,7 +26,7 @@ jobs:
 
       - name: Lint
         run: npm run lint -- --max-warnings=0
-        
+
       - name: Comprobar formato
         run: npm run format:check
 
