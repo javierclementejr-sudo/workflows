@@ -40,10 +40,7 @@ paths:
         content:
           application/json:
             schema:
-              type: object
-              required: [title]
-              properties:
-                title: { type: string }
+              $ref: '#/components/schemas/NoExiste'
       responses:
         '201': { description: Tarea creada }
         '400': { description: Título no válido }
